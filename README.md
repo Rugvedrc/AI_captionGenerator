@@ -1,4 +1,9 @@
-# Creative Caption Generator
+# AI Image Caption Generator with Google Gemini and Streamlit
+
+<!-- overview -->
+**A small Python app that writes three short captions for an uploaded image** using Gemini Vision and Streamlit. A simple starting point for learning multimodal AI.
+
+<!-- /overview -->
 
 A Streamlit web application that generates creative captions for images using Google's Gemini AI model.
 
@@ -73,11 +78,7 @@ google-generativeai
 pillow
 ```
 
-You can create a `requirements.txt` file with these dependencies:
-
-```bash
-pip freeze > requirements.txt
-```
+Install them with `pip install -r requirements.txt`.
 
 ## How It Works
 
@@ -132,7 +133,7 @@ Examples of alternative prompts:
 
 ## License
 
-This project is open source and available for personal and educational use.
+[MIT](LICENSE)
 
 ## Acknowledgments
 
@@ -147,3 +148,19 @@ For issues or questions:
 - File an issue in the repository
 
 ---
+
+## FAQ
+
+### Which model generates captions?
+
+The code requests `gemini-1.5-flash-latest`. If Google has retired it, change the model name in `app.py`.
+
+### Does it train a model?
+
+No. It calls the Gemini API.
+
+## Author
+
+Built by **[Rugved Rajesh Chandekar](https://rugved.me/)** ([@Rugvedrc](https://github.com/Rugvedrc)), AI/ML and backend engineer in Bengaluru, India.
+
+[Website](https://rugved.me/) · [LinkedIn](https://linkedin.com/in/rugvedchandekar) · [Google Scholar](https://scholar.google.co.in/citations?user=ujRXbHoAAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0009-4584-0541)
